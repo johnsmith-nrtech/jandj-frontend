@@ -1,0 +1,1976 @@
+// @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEz0dL_nz.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzQdL_nz.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzwdL_nz.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzMdL_nz.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEz8dL_nz.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEz4dL_nz.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzAdLw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc3CsTKlA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc-CsTKlA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc2CsTKlA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc5CsTKlA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc1CsTKlA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc0CsTKlA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc6CsQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xFIzIFKw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xMIzIFKw.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xEIzIFKw.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xLIzIFKw.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xHIzIFKw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xGIzIFKw.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc3CsTKlA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc-CsTKlA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc2CsTKlA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc5CsTKlA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc1CsTKlA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc0CsTKlA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc6CsQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic3CsTKlA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic-CsTKlA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic2CsTKlA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic5CsTKlA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic1CsTKlA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic0CsTKlA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic6CsQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc3CsTKlA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc-CsTKlA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc2CsTKlA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc5CsTKlA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc1CsTKlA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc0CsTKlA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc6CsQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxFIzIFKw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxMIzIFKw.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxEIzIFKw.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxLIzIFKw.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxHIzIFKw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxGIzIFKw.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxIIzI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCRc4EsA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fABc4EsA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCBc4EsA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBxc4EsA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fCxc4EsA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fChc4EsA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu72xKOzY.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu5mxKOzY.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7mxKOzY.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4WxKOzY.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7WxKOzY.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu7GxKOzY.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fCRc4EsA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fABc4EsA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fCBc4EsA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBxc4EsA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fCxc4EsA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fChc4EsA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBBc4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCRc4EsA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfABc4EsA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCBc4EsA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBxc4EsA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfCxc4EsA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfChc4EsA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfCRc4EsA.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfABc4EsA.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfCBc4EsA.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfBxc4EsA.woff2) format('woff2');
+  unicode-range: U+0370-03FF;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfCxc4EsA.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfChc4EsA.woff2) format('woff2');
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfBBc4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+$theme_bg_grey : #fbfbfd;
+$theme_blue_color :#006EDB;
+$theme_hover_light_bg : #006edb25;
+$theme_light_grey: #d5d5d5;
+$theme_dark_grey :#727272;
+$theme_white : white;
+$theme_red : rgb(243, 36, 0);
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: $theme_bg_grey !important;
+}
+
+
+@mixin regular_font {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+}
+
+@mixin flex_space_between {
+  display: flex;
+  justify-content: space-between;
+}
+
+@mixin modal_common {
+  margin: auto;
+  background: white;
+  height: fit-content;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.ga-card-apqp {
+  padding: 20px !important;
+  margin-bottom: 20px;
+  @include regular_font();
+
+  label {
+
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .icons-with-actions {
+    display: flex;
+    justify-content: end;
+    font-size: 14px;
+    gap: 5px;
+
+    .icon {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+      margin-bottom: 0px;
+      color: $theme_blue_color;
+      padding: 5px 10px;
+
+      &:hover {
+        border-radius: 10px;
+        background-color: $theme_hover_light_bg;
+        cursor: pointer;
+
+      }
+    }
+  }
+
+  .note-text {
+
+    margin: 10px 0px;
+
+    p {
+      @include regular_font();
+      font-size: 14px;
+    }
+
+  }
+
+  .add-notes {
+    margin-top: 15px;
+
+    .btns-box {
+      @include flex_space_between();
+    }
+
+    .save-btn,
+    .cancel-btn {
+      margin-top: 10px;
+    }
+
+    .save-btn {
+      // background-color: $theme_blue_color;
+    }
+
+    .cancel-btn {
+      margin-left: 10px;
+    }
+
+    .delete-btn {
+      // margin-left: auto;
+      margin-top: 5px;
+      margin-right: 5px;
+    }
+
+
+
+  }
+
+
+  .map {
+    @include flex_space_between();
+    gap: 10px;
+  }
+
+  .signature {
+    button {
+      padding: 5px 20px;
+    }
+
+  }
+
+  .signature-img {
+
+    margin-top: 10px;
+    @include flex_space_between();
+
+    img {
+
+      max-width: 60px;
+      max-height: 90px;
+    }
+
+    .icon {
+      width: 25px;
+    }
+
+
+
+  }
+
+  .ga-yes-no-field {
+    .ga-yes-no-btns {
+
+      display: flex;
+      gap: 10px;
+
+      button {
+        padding: 7px 30px;
+      }
+
+      .yes {
+        background: $theme_blue_color;
+        color: $theme_white;
+      }
+
+      .no {
+
+        background: $theme_red;
+        color: $theme_white;
+        border-color: $theme_red;
+
+      }
+    }
+  }
+
+
+}
+
+.apqp-drawer {
+
+  .MuiDrawer-paper {
+    min-width: 350px !important;
+    padding: 10px 15px !important;
+  }
+
+  .ga-field {
+    margin-bottom: 15px;
+    @include regular_font();
+
+    label {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .date-time-picker {
+      min-width: 100%;
+    }
+  }
+
+  .close-icon-box {
+    display: flex;
+    justify-content: end;
+
+    .close-icon-btn {
+      color: $theme_blue_color;
+
+    }
+
+  }
+
+
+}
+
+
+.mcq-drawer {
+
+  .MuiDrawer-paper {
+    min-width: 350px !important;
+    padding: 10px 15px !important;
+  }
+
+  .tb-field {
+    margin-bottom: 15px;
+    @include regular_font();
+
+    label {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .date-time-picker {
+      min-width: 100%;
+    }
+  }
+
+  .close-icon-box {
+    display: flex;
+    justify-content: end;
+
+    .close-icon-btn {
+      color: $theme_blue_color;
+
+    }
+
+  }
+
+
+}
+
+.data-grid-custom .MuiTablePagination-selectLabel {
+  margin: 0 auto;
+  margin-bottom: 0 !important;
+}
+
+.data-grid-custom .MuiTablePagination-displayedRows {
+  margin: 0 auto;
+  margin-bottom: 0 !important;
+}
+
+.ga-modal {
+  padding-top: 5rem;
+
+
+  .modal-upper {
+    @include flex_space_between();
+
+    .close-icon-btn {
+      color: $theme_blue_color;
+    }
+  }
+
+
+  .modal-box-map {
+
+    @include modal_common();
+
+    max-width: 700px;
+
+
+    @include regular_font();
+
+
+    .map-fields {
+      @include flex_space_between();
+      gap: 10px;
+
+
+    }
+
+    .modal-head {
+      margin-bottom: 10px;
+    }
+
+  }
+
+  .modal-box-signature {
+    max-width: 400px;
+    @include regular_font();
+    @include modal_common();
+
+
+    label {
+      min-width: 100%;
+      padding: 10px;
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      font-size: 15px;
+      color: $theme_blue_color;
+      @include regular_font();
+
+      &:hover {
+        background-color: $theme_hover_light_bg;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      .icon {
+        font-size: 20px;
+        // margin: auto;
+      }
+    }
+  }
+}
+
+.feedback-modal {
+  padding-top: 5rem;
+
+
+  .modal-upper {
+    @include flex_space_between();
+
+
+    background-color: $theme_blue_color;
+    color: #fbfbfd;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    padding-left: 15px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+    h2 {
+      margin-top: 5px;
+    }
+
+    .close-icon-btn {
+      color: white;
+    }
+  }
+
+
+  .modal-box {
+
+    @include modal_common();
+
+    max-width: 700px;
+
+    @include regular_font();
+
+
+    // .map-fields {
+    //     @include flex_space_between();
+    //     gap: 10px;
+
+
+    // }
+
+    .modal-head {
+      margin-bottom: 10px;
+    }
+
+  }
+
+  .feedback-modal-box {
+    max-width: 400px;
+    @include regular_font();
+    @include modal_common();
+    padding: 0px;
+  }
+
+  .feedback-section {
+    padding: 15px;
+
+    .images {
+      margin-top: 20px;
+    }
+
+    .images label {
+      width: 100%;
+    }
+
+    .feedback-btns {
+      display: flex;
+      margin-top: 15px;
+      gap: 10px;
+    }
+  }
+
+
+}
+
+.ga-accordion {
+
+  margin-bottom: 15px;
+  background: transparent !important;
+  box-shadow: none !important;
+
+  &::before {
+    content: none !important;
+  }
+
+  .ga-accordion-detail {
+    padding: 15px 0px;
+    padding-bottom: 0px;
+  }
+
+  .ga-accordion-head {
+    background-color: $theme_blue_color;
+    color: $theme_white;
+    border-radius: 10px;
+
+
+
+    svg {
+      fill: $theme_white;
+    }
+  }
+}
+
+.checklistdropdown {
+  .chip {
+    background-color: $theme_blue_color;
+  }
+
+  .option {
+    &:hover {
+      background-color: $theme_blue_color;
+    }
+  }
+
+  .highlightOption {
+    background-color: $theme_blue_color;
+  }
+}
+
+.signature-section {
+
+
+  .signature-pad {
+    border: 1px solid black;
+    border-radius: 5px;
+    max-width: fit-content;
+    max-height: fit-content;
+
+
+    canvas {
+      min-width: 100% !important;
+      width: 100%;
+      margin: auto;
+    }
+
+  }
+
+  .signature-btns {
+    display: flex;
+    margin-top: 15px;
+    gap: 10px;
+  }
+}
+
+
+.steps-header {
+  background-color: white !important;
+  box-shadow: 0px 1px 2px #a0a0a0;
+
+  .head {
+    color: black;
+    @include regular_font();
+    font-size: 20px;
+  }
+}
+
+.dashboard-sidebar {
+  @include regular_font();
+
+  .MuiDrawer-paper {
+
+    max-width: 300px;
+    min-width: 250px !important;
+
+    .logo {
+      max-width: 200px;
+      margin: 0px auto;
+    }
+
+
+  }
+
+}
+
+// Step Pages
+
+.page-step-section {
+  padding-bottom: 20px;
+
+  .next-step-btn {
+    float: right;
+  }
+
+  .content {
+    border: 1px solid $theme_light_grey;
+    margin-bottom: 20px;
+    @include regular_font();
+    padding: 10px 15px;
+
+    // font-weight: 400;
+
+    .page-title {
+      font-size: 16px;
+
+    }
+
+    .number-of-page {
+      font-size: 13px;
+      color: $theme_dark_grey;
+      font-weight: 400;
+    }
+  }
+}
+
+.apqp-container {
+  .next-step-btn {
+    margin-bottom: 50px;
+  }
+}
+
+.report-page {
+  @include regular_font();
+  padding: 30px 0px;
+
+  .report-logo {
+    max-width: 250px;
+  }
+
+  .head {
+
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 15px;
+  }
+
+  .questionAnswerCard {
+    margin-top: 15px;
+
+
+    h6 {
+      font-size: 15px;
+      font-weight: 400;
+      color: $theme_dark_grey;
+    }
+
+    .answer {
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    .note {
+      font-size: 12px;
+      color: $theme_dark_grey;
+    }
+
+    .signature-area {
+      img {
+        max-width: 100px;
+      }
+    }
+  }
+}
+
+.answers-section-ga {
+  margin: 15px 0px;
+
+
+}
+
+.report-page {
+  @include regular_font();
+  padding: 30px 0px;
+
+  .report-logo {
+    max-width: 250px;
+  }
+
+  .head {
+
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 15px;
+  }
+
+  .questionAnswerCard {
+    margin-top: 15px;
+
+
+    h6 {
+      font-size: 15px;
+      font-weight: 400;
+      color: $theme_dark_grey;
+    }
+
+    .answer {
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    .notes-section {
+      // background-color: $theme_dark_grey;
+    }
+
+    .note {
+      font-size: 12px;
+      color: $theme_dark_grey;
+    }
+
+    .signature-area {
+      img {
+        max-width: 100px;
+      }
+    }
+  }
+
+
+  .apqp-section-wise-links {
+    position: fixed;
+    max-width: 160px;
+
+    span {
+      color: $theme_blue_color;
+      font-size: 12px;
+    }
+  }
+
+  @media print {
+
+    html,
+    body {
+      width: 210mm;
+      // height: 297mm;
+      // height: 100vh;
+      // min-height: 297mm;
+    }
+
+    .apqp-section-wise-links {
+      display: none;
+    }
+
+    .questionAnswerCard {
+      margin-top: '10px';
+      page-break-after: always;
+    }
+
+    // body {
+    //   page-break-after:always;
+    // }
+
+    @page {
+      size: A4;
+      margin: 0;
+      height: 100vh;
+    }
+  }
+}
+
+.answers-section-ga {
+  margin: 15px 0px;
+
+
+}
+
+// Choose Apqp
+
+
+
+.check-list-card {
+  border: 1px solid $theme_blue_color;
+  border-radius: 5px;
+  display: flex;
+  text-decoration: none;
+  padding: 20px 0px;
+  margin: 10px;
+
+  .icon-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .icon {
+      // padding: 10px;
+      // background-color: $theme_light_grey;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      margin: 0px 20px;
+    }
+
+  }
+
+  .content {
+
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+    padding-right: 20px;
+
+    h3 {
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+  }
+
+}
+
+.jnj-logo-inspection-list {
+  max-width: 200px;
+  margin: auto;
+}
+
+.inspection-list-apqp {
+  display: flex;
+  flex-direction: column;
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .inspection-col-with-img {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    img {
+      width: 30px;
+      height: 30px;
+    }
+
+    h3 {
+      font-size: 14px;
+    }
+
+    .content {
+      .name {
+        font-size: 15px;
+        margin: 0px;
+
+      }
+
+      .checklist-title {
+        color: #727272;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+
+.temperature {
+
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0;
+    /* <-- Apparently some margin are still there even though it's hidden */
+  }
+
+  input[type=number] {
+    -moz-appearance: textfield;
+    /* Firefox */
+  }
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('src/css/fonts/NotoSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('src/css/fonts/NotoSans-Medium.ttf') format('truetype');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('src/css/fonts/NotoSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('src/css/fonts/NotoSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('src/css/fonts/NotoSans-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Noto Sans', sans-serif !important;
+
+  .dropdown-custom-shadow {
+    box-shadow: rgba(0, 0, 0, 0.15) 2px 2px 16px 2px !important;
+  }
+
+  .fs-custom-14 {
+    font-size: 14px !important;
+  }
+
+  .fs-custom-12 {
+    font-size: 12.8px !important;
+  }
+
+  .text-custom-gray {
+    color: #545F70 !important;
+  }
+
+  .text-custom-black {
+    color: #1F2533 !important;
+  }
+
+  .text-custom-magenda {
+    color: #4740d4 !important;
+  }
+
+  .btn-custom-magenda {
+    color: #4740d4 !important;
+
+    &:hover {
+      background-color: #ecedfe !important;
+    }
+  }
+
+  .btn-custom-gray {
+    color: #545F70 !important;
+
+    &:hover {
+      background-color: #bfc6d4 !important;
+    }
+  }
+
+  .p-custom-12-8 {
+    padding: 12px 8px !important;
+  }
+
+  .p-custom-12-20 {
+    padding: 12px 20px !important;
+  }
+
+  .p-custom-8-16 {
+    padding: 8px 16px !important;
+  }
+
+  .flexer {
+    display: flex;
+    align-items: flex-start;
+    gap: 0 8px;
+  }
+
+  img {
+    display: grid !important;
+  }
+
+  .bg-custom-light-blue {
+    background-color: #E9EEF6 !important;
+  }
+
+  .bg-custom-pale-blue {
+    background-color: #F8F9FC !important;
+  }
+
+  .flex-custom {
+    display: flex !important;
+  }
+
+  .click-custom-active {
+    &:hover {
+      background-color: #E9EEF6 !important;
+    }
+
+    &:active {
+      color: #1F2533 !important;
+      background-color: #E9EEF6 !important;
+    }
+  }
+
+  .border-custom-gray {
+    border: 1px solid #bfc6d4 !important;
+  }
+
+  .input-custom-outline {
+    border: 1px solid #bfc6d4 !important;
+
+    &:focus {
+      box-shadow: none !important;
+      outline: 0;
+      border: 1px solid #675df4 !important;
+    }
+
+    &[type=checkbox] {
+      border: 2px solid #7E8793 !important;
+      background-color: transparent !important;
+      cursor: pointer;
+
+      &:checked {
+        border: 0 !important;
+        box-shadow: none !important;
+        background-color: #4740d4 !important;
+        padding: 8px !important;
+      }
+    }
+  }
+
+  .p-custom-6 {
+    padding: 6px !important;
+  }
+
+  .table-custom-shadow {
+    &:hover {
+      box-shadow: rgba(0, 0, 0, 0.05) 0px 0.3px 0.9px, rgba(0, 0, 0, 0.09) 0px 1.6px 6px;
+    }
+  }
+}
+
+.tableTimeRow {
+  td {
+    background-color: #4b6efd4d !important;
+
+    span {
+      padding-left: 10px;
+      color: #0000009e;
+      font-weight: bold;
+    }
+  }
+}
+
+.btn-arrow-custom,
+.btn-arrow-custom-end,
+.btn-arrow-custom-start {
+  padding: 0px 26px !important;
+  // margin:-15px !important;
+  width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.btn-arrow-custom {
+  clip-path: polygon(75% 0, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0 0);
+}
+
+.btn-arrow-custom-start {
+  clip-path: polygon(75% 0, 100% 50%, 75% 100%, 0% 100%, 0% 50%, 0 0);
+}
+
+.btn-arrow-custom-end {
+  clip-path: polygon(75% 0, 100% 0%, 100% 100%, 0% 100%, 25% 50%, 0 0);
+}
+
+ul.breadcrumbs-custom {
+  margin: 0px 0px 0px;
+  padding: 0px;
+  font-size: 0px;
+  line-height: 0px;
+  display: flex;
+  *display: inline;
+  zoom: 1;
+  vertical-align: top;
+  height: 40px;
+}
+
+ul.breadcrumbs-custom li {
+  position: relative;
+  margin: 0px 0px;
+  padding: 0px;
+  list-style: none;
+  list-style-image: none;
+  display: inline-block;
+  *display: inline;
+  zoom: 1;
+  vertical-align: top;
+  border-left: 1px solid #ccc;
+  transition: 0.3s ease;
+}
+
+ul.breadcrumbs-custom li:hover:before {
+  // border-left: 10px solid #006EDB;
+  border-left: 8px solid 817EF6;
+}
+
+ul.breadcrumbs-custom li:hover a {
+  color: #FFFFFF;
+  background: #817EF6;
+}
+
+ul.breadcrumbs-custom li:before {
+  content: "";
+  position: absolute;
+  right: -9px;
+  top: -1px;
+  z-index: 20;
+  border-left: 10px solid transparent;
+  border-top: 22px solid transparent;
+  border-bottom: 22px solid transparent;
+  transition: 0.3s ease;
+}
+
+ul.breadcrumbs-custom li:after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  top: -1px;
+  z-index: 10;
+  border-left: 10px solid #ccc;
+  border-top: 22px solid transparent;
+  border-bottom: 22px solid transparent;
+}
+
+ul.breadcrumbs-custom li.active a {
+  color: #FFFFFF;
+  background: #817EF6;
+}
+
+ul.breadcrumbs-custom li.first {
+  border-left: none;
+}
+
+ul.breadcrumbs-custom li.first a {
+  font-size: 18px;
+  padding-left: 20px;
+  border-radius: 5px 0px 0px 5px;
+}
+
+ul.breadcrumbs-custom li.last:before {
+  display: none;
+}
+
+ul.breadcrumbs-custom li.last:after {
+  display: none;
+}
+
+ul.breadcrumbs-custom li.last a {
+  padding-right: 20px;
+  // border-radius: 0px 40px 40px 0px;
+}
+
+ul.breadcrumbs-custom li a {
+  display: block;
+  font-size: 12px;
+  line-height: 40px;
+  color: #757575;
+  padding: 0px 15px 0px 25px;
+  // padding: 8px 16px;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #ddd;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.spinner {
+  margin: auto;
+}
+
+.spinner>div {
+  width: 18px;
+  height: 18px;
+  background-color: #4740d4;
+
+  border-radius: 100%;
+  display: inline-block;
+  -webkit-animation: sk-bouncedelay 1.4s infinite ease-in-out both;
+  animation: sk-bouncedelay 1.4s infinite ease-in-out both;
+}
+
+.spinner .bounce1 {
+  -webkit-animation-delay: -0.32s;
+  animation-delay: -0.32s;
+}
+
+.spinner .bounce2 {
+  -webkit-animation-delay: -0.16s;
+  animation-delay: -0.16s;
+}
+
+@-webkit-keyframes sk-bouncedelay {
+
+  0%,
+  80%,
+  100% {
+    -webkit-transform: scale(0)
+  }
+
+  40% {
+    -webkit-transform: scale(1.0)
+  }
+}
+
+@keyframes sk-bouncedelay {
+
+  0%,
+  80%,
+  100% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+  }
+
+  40% {
+    -webkit-transform: scale(1.0);
+    transform: scale(1.0);
+  }
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
